@@ -5,7 +5,7 @@ Customer churn prediction is a machine learning project that identifies customer
 
 ---
 
-## 🚀 Features
+## 🚀 Features 
 - Data loading and exploration
 - Data preprocessing and cleaning
 - Handling missing values
