@@ -17,7 +17,7 @@ Customer churn prediction is a machine learning project that identifies customer
 - Performance evaluation
 - Confusion matrix visualization
 
----
+---  
 ## 🛠️ Technologies Used
 - Python
 - NumPy
